@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zelda Wiki Fan</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  
+  <header class="header">
+    <h1 class="header__titulo"> Zelda Wiki Fan</h1>
+    <p class="header__subtitulo">Explora, comenta y guarda tus juegos favoritos</p>
+    <nav class="header__nav">
+      <button class="nav-btn activo" data-seccion="juegos">Juegos</button>
+      <button class="nav-btn" data-seccion="favoritos">Favoritos</button>
+      <button class="nav-btn" data-seccion="comentarios">Comentarios</button>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    
+    <section id="seccion-juegos" class="seccion">
+      <h2 class="seccion__titulo"> Catálogo de Juegos</h2>
+      <div class="buscador-wrapper">
+        <input
+          type="text"
+          id="buscador"
+          class="buscador"
+          placeholder="Buscar por nombre o consola..."
+        />
+      </div>
+      <div id="contenedor-juegos" class="grid-juegos">
+        <p class="mensaje-carga">Cargando juegos...</p>
+      </div>
+    </section>
+
+    
+    <section id="seccion-favoritos" class="seccion oculto">
+      <h2 class="seccion__titulo"> Mis Favoritos</h2>
+      <p class="seccion__desc">Juegos que guardaste como favoritos.</p>
+      <div id="contenedor-favoritos" class="grid-juegos">
+        <p class="mensaje-vacio">Aún no tienes favoritos guardados.</p>
+      </div>
+      <button id="btn-limpiar-favoritos" class="btn btn-peligro">
+         Limpiar favoritos
+      </button>
+    </section>
+
+    
+    <section id="seccion-comentarios" class="seccion oculto">
+      <h2 class="seccion__titulo"> Dejar un Comentario</h2>
+      <p class="seccion__desc">Comparte tu opinión sobre la saga Zelda.</p>
+
+      <form id="form-comentario" class="form" novalidate>
+
+        <div class="campo">
+          <label for="campo-nombre">Nombre *</label>
+          <input type="text" id="campo-nombre" placeholder="Tu nombre" />
+          <span class="error" id="error-nombre"></span>
+        </div>
+
+        <div class="campo">
+          <label for="campo-email">Correo electrónico *</label>
+          <input type="email" id="campo-email" placeholder="correo@ejemplo.com" />
+          <span class="error" id="error-email"></span>
+        </div>
+
+        <div class="campo">
+          <label for="campo-juego">Juego favorito *</label>
+          <select id="campo-juego">
+            <option value="">-- Selecciona un juego --</option>
+            <option value="Ocarina of Time">Ocarina of Time</option>
+            <option value="Breath of the Wild">Breath of the Wild</option>
+            <option value="Majora's Mask">Majora's Mask</option>
+            <option value="Tears of the Kingdom">Tears of the Kingdom</option>
+            <option value="A Link to the Past">Skyward Sword</option>
+            <option value="Wind Waker">Wind Waker</option>
+          </select>
+          <span class="error" id="error-juego"></span>
+        </div>
+
+        <div class="campo">
+          <label for="campo-comentario">Comentario * (mín. 20 caracteres)</label>
+          <textarea
+            id="campo-comentario"
+            rows="4"
+            placeholder="¿Qué piensas de la saga?"
+          ></textarea>
+          <span class="contador" id="contador-chars">0 / 20 mínimo</span>
+          <span class="error" id="error-comentario"></span>
+        </div>
+
+        <div class="campo">
+          <label for="campo-confirmar">Confirmar correo *</label>
+          <input type="email" id="campo-confirmar" placeholder="Repite tu correo" />
+          <span class="error" id="error-confirmar"></span>
+        </div>
+
+        <button type="submit" class="btn btn-principal">Enviar comentario</button>
+      </form>
+
+      
+      <div id="lista-comentarios" class="lista-comentarios"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Fan project · No oficial ·</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "titulo": "The Legend of Zelda: Ocarina of Time",
+    "año": 1998,
+    "consola": "Nintendo 64",
+    "descripcion": "La primera entrega en 3D de la saga. Link debe viajar en el tiempo para derrotar a Ganondorf y salvar Hyrule.",
+    "puntuacion": 99
+  },
+  {
+    "id": 2,
+    "titulo": "The Legend of Zelda: Breath of the Wild",
+    "año": 2017,
+    "consola": "Nintendo Switch",
+    "descripcion": "Un mundo abierto revolucionario donde Link despierta de un largo sueño para enfrentarse a Calamidad Ganon.",
+    "puntuacion": 97
+  },
+  {
+    "id": 3,
+    "titulo": "The Legend of Zelda: Majora's Mask",
+    "año": 2000,
+    "consola": "Nintendo 64",
+    "descripcion": "Link tiene solo 3 días para salvar Términa de la Luna que cae. Lo que lo lleva a repetir este ciclo de 3 dias con diversas mascaras. Una aventura oscura y emotiva.",
+    "puntuacion": 95
+  },
+  {
+    "id": 4,
+    "titulo": "The Legend of Zelda: Tears of the Kingdom",
+    "año": 2023,
+    "consola": "Nintendo Switch",
+    "descripcion": "Secuela de BotW. Link explora las islas del cielo y las profundidades de Hyrule con nuevos poderes.",
+    "puntuacion": 96
+  },
+  {
+    "id": 5,
+    "titulo": "The Legend of Zelda: Skyward Sword",
+    "año": 2011,
+    "consola": "Nintendo Wii",
+    "descripcion": "Detalla el nacimiento de la Espada Maestra y la historia ancestral entre la Diosa Hylia y el primer Héroe.",
+    "puntuacion": 93
+  },
+  {
+    "id": 6,
+    "titulo": "The Legend of Zelda: Wind Waker",
+    "año": 2002,
+    "consola": "GameCube",
+    "descripcion": "Un océano vastísimo separa las islas de Hyrule. Link navega los mares para rescatar a su hermana y detener a Ganondorf.",
+    "puntuacion": 96
+  }
+]
